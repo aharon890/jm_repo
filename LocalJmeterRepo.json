@@ -1,0 +1,20 @@
+[
+	    {
+        "id" : "ojdbc11",
+        "name" : "ojdbc11",
+        "description" : "ojdbc11",
+        "screenshotUrl" : "",
+        "helpUrl": "https://mvnrepository.com/artifact/com.oracle.database.jdbc/ojdbc11/21.6.0.0.1",
+        "vendor": "https://mvnrepository.com/artifact/com.oracle.database.jdbc/ojdbc11/21.6.0.0.1",
+        "markerClass": "com.site.my.demo.plugin.SomeGuiClass",
+        "installerClass": "com.site.my.demo.plugin.InstallerClass",
+        "versions" : {
+            "21.6.0.0.1" : {
+                "downloadUrl" : "https://repo1.maven.org/maven2/com/oracle/database/jdbc/ojdbc11/21.6.0.0.1/ojdbc11-21.6.0.0.1.jar",
+                "libs" : {
+                    "graph-builder" : "https://repo1.maven.org/maven2/com/oracle/database/jdbc/ojdbc11/21.6.0.0.1/ojdbc11-21.6.0.0.1.jar"
+                }
+            }
+        }
+    }
+]
